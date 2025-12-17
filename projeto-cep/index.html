@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Busca CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    
+    <h1>Consulta de CEP</h1>
+    <p>Projeto desenvolvido em JavaScript utilizando Fetch API e Web Storage</p>
+    </header>
+
+    <main class="container">
+     <form id="formEndereco">
+      <label>CEP</label>
+      <input type="text" id="cep" placeholder="Digite o CEP" maxlength="8">
+
+      <label>Rua</label>
+      <input type="text" id="rua">
+
+      <label>Bairro</label>
+      <input type="text" id="bairro">
+
+      <label>Cidade</label>
+      <input type="text" id="cidade">
+
+      <label>Estado</label>
+      <input type="text" id="estado">
+
+      <button type="button" id="limpar">Limpar dados</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Projeto de Portfólio de TI • JavaScript • API ViaCEP</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
